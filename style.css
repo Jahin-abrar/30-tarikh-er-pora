@@ -1,0 +1,18 @@
+.j1{
+    background-color: aqua;
+    color: brown;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+
+.j2{
+    background-color: aqua;
+    color: brown;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+.j3{
+    color: chocolate;
+}
